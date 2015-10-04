@@ -2,7 +2,7 @@
 
 The application makes use of SQLite when it generates a database file. The Database object is RunnerDatabase and is contained in the RunnerDatabase.h and RunnerDatabase.cpp files. Below is the database entries, attributes, and their corresponding datatypes.   
 
-As of this current release, there are three tables maintained in the database: An Athlete table, an Event table, and a Profile Table. The Athlete Table contains a listing of all of the athletes in the database. The Event table contains all of the events, times, and corresponding athletes. Finally, the Profile Table contains the profiles that contain all of the corresponding athletes.
+As of this current release, there are three tables maintained in the database: An Athlete table, an Event table, and a Profile Table. The Athlete Table contains a listing of all of the athletes in the database. The Event table contains all of the events, times, and corresponding athletes. Finally, the Profile Table contains the profiles that contain all of the corresponding athletes relating to some type of grouping (Sprinters, Long Distance, etc.).
 
 ## Athlete Table
 * **ID_NUMBER; integer, KEY VALUE AUTOINCREMENT**
