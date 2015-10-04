@@ -17,6 +17,6 @@ As of this current release, there are three tables maintained in the database: A
 * EVENT_ORDER_COLUMN; integer
 
 ## Profile Table
-* **ID_COLUMN; integer, KEY AUTOINCREMENT**
+* **ID_COLUMN; integer, KEY VALUE AUTOINCREMENT**
 * NAME_COLUMN; varchar(80)
 * ATHLETE_LIST_COLUMN; TEXT
